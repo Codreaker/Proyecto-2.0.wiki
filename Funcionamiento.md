@@ -13,5 +13,5 @@ El movimiento de los enemigos se realiza utilizando el método move y una variab
 
 Usando el método coords obtenemos la posición de la nave y usando el método bbox se obtiene las coordenadas de la nave y del enemigo y comparándolas se detecta el momento que en colisionar y se resta la vida ya sea de la nave y se elimina el enemigo utilizando las globales que se asignan para la vida de cada uno. Este proceso se repite en los 3 niveles. 
 
-Para el movimiento del enemigo de la dificultad seleccionada nivel se crea una variable que genera la velocidad y su dirrecion generada por el randint el cual se le asigna al método mové.
+Para el movimiento del enemigo de la dificultad seleccionada nivel se crea una variable que genera la velocidad y su dirección generada por el randint el cual se le asigna al método move.
 
