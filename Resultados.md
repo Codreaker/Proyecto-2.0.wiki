@@ -11,7 +11,7 @@ Como se observa en la siguiente captura se muestran el nombre de las 7 personas 
 
 
 
-![](https://github.com/Codreaker/Proyecto-2.0/blob/master/wiki_images/image.png)
+![](https://github.com/Codreaker/Proyecto-2.0/blob/master/wiki_images/Captura%20de%20pantalla%20(121).png)
  
 Se observa el movimiento de de forma aleatoria en X y Y en la dificultad facil  y cuando choca con la nave le quita a esta 1 punto de vida ademas de que el enemigo se elimina y el puntaje aumenta de 1 en uno conforme vaya pasando cada segundo. Además podemos observar la información en la parte inferior que corresponde al nombre que el jugador ingreso en la pantalla de inicio, el puntaje, el tiempo transcurrido, la vida de la nave y la una barra de progreso. Este enemigo tiene 1 punto de vida ademas de un botton de mute para silenciar la musica.
 
