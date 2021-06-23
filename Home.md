@@ -11,8 +11,5 @@ Estudiantes:
 Luis Arturo Morera Cortes Carné: 2021062179
 
 Cristopher Blanco Fallas Carné: 2021527040
- 
-2021527040
-2021062179
 
 I Semestre 2021
