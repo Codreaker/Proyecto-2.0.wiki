@@ -31,7 +31,7 @@ Aquí se observa al enemigo de la dificultad intermedia además del movimiento d
 
 ![](https://github.com/Codreaker/Proyecto-2.0/blob/master/wiki_images/100038900542_199512.jpg)
 
-Como se observa en el siguiente captura cuando el jugador logra superar a alguien del top 7 se le mostrar el siguiente mensaje mencionando en que posición se le fue colocado además de su puntuación obtenida total
+Como se observa en la anterior captura cuando el jugador logra superar a alguien del top 7 se le mostrar el siguiente mensaje mencionando en que posición se le fue colocado además de su puntuación obtenida total
 
 
 ![](https://github.com/Codreaker/Proyecto-2.0/blob/master/wiki_images/Captura%20de%20pantalla%20(119).png)
