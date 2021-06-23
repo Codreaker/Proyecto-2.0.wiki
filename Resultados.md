@@ -1,13 +1,13 @@
 ![](https://github.com/Codreaker/Proyecto-2.0/blob/master/wiki_images/100057900120_134024.jpg)
 
-como se observa en la siguiente captura de la Pantalla inicial del juego donde se muestra el entry para escribir el nombre, los radiobutton para escoger la dificultad, el botón de jugar para iniciar el juego en el nivel seleccionado, botón para la ventana about y botón para la ventana de puntajes además de un botton de mute para silenciar la música.
+como se observa en la anterior captura de la Pantalla inicial del juego donde se muestra el entry para escribir el nombre, los radiobutton para escoger la dificultad, el botón de jugar para iniciar el juego en el nivel seleccionado, botón para la ventana about y botón para la ventana de puntajes además de un botton de mute para silenciar la música.
 
 ![](https://github.com/Codreaker/Proyecto-2.0/blob/master/wiki_images/100062500087_170798.jpg)
 
 se observa como se cambia entre la pantalla de inicio con la de about que muestra unos créditos e información sobre como mover la nave y ambas ventanas cuentan con un botón para retornar a la ventana de inicio.
 
 ![](https://github.com/Codreaker/Proyecto-2.0/blob/master/wiki_images/100078100101_60007.jpg)
-Como se observa en la siguiente captura se muestran el nombre de las 7 personas que han obtenido el mayor puntaje además de su puntación en orden de mayor a menos gracias al quick sort.
+Como se observa en la anterior captura se muestran el nombre de las 7 personas que han obtenido el mayor puntaje además de su puntación en orden de mayor a menos gracias al quick sort.
 
 
 
