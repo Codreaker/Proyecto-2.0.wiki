@@ -7,9 +7,11 @@ CE1102 de taller de programación grupo 4
 Profesor: Ing. Luis A. Barboza Artavia
 
 Estudiantes: 
-Luis Arturo Morera Cortes y
- Cristopher Blanco Fallas
-Carné: 
+
+Luis Arturo Morera Cortes Carné: 2021062179
+
+Cristopher Blanco Fallas Carné: 2021527040
+ 
 2021527040
 2021062179
 
