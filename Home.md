@@ -1,8 +1,10 @@
 Instituto Tecnológico de Costa Rica
+
 Área de ingeniería en computadores
 
 CE1102 de taller de programación grupo 4
-2 Proyecto de taller de programación
+
+Proyecto 2 de taller de programación
 
 Profesor: Ing. Luis A. Barboza Artavia
 
